@@ -2,7 +2,7 @@
 
 A personal portfolio website showcasing my work in **data science, statistics, machine learning, and deep learning**. I'm an M.Sc. Mathematics student based in Mumbai, India, and this site brings together my projects, skills, and experience in one place.
 
-🔗 **Live site:** [your-portfolio-link](https://your-portfolio-link)
+🔗 **Live site:** [portfolio-link](https://akash-mishra-007.github.io/portfolio/)
 
 ## Sections
 
