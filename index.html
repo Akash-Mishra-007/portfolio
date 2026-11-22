@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Mishra Akash Kumar — Data Scientist </title>
+<title>Mishra Akash Kumar — Data Scientist</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -256,34 +256,6 @@ section{padding:7rem 4rem}
 }
 .exp-achievements li::before{content:'–';position:absolute;left:0;color:var(--gold)}
 
-/* ─── TESTIMONIALS ─── */
-.testimonials{background:var(--white)}
-.testimonials-grid{
-  display:grid;grid-template-columns:1fr 1fr;
-  gap:2px;margin-top:4rem;
-}
-.testimonial-card{
-  padding:2.75rem;background:var(--cream2);
-  position:relative;transition:var(--transition);
-}
-.testimonial-card:hover{background:var(--cream)}
-.testimonial-card::before{
-  content:'\201C';font-family:var(--serif);font-size:6rem;line-height:0.55;
-  color:var(--gold-light);position:absolute;top:2.25rem;right:2.25rem;opacity:0.35;
-}
-.testimonial-text{
-  font-family:var(--serif);font-size:1.05rem;line-height:1.8;
-  color:var(--ink-muted);font-style:italic;margin-bottom:2rem;
-}
-.testimonial-author{display:flex;align-items:center;gap:1rem}
-.author-avatar{
-  width:42px;height:42px;border-radius:50%;background:var(--cream3);flex-shrink:0;
-  display:flex;align-items:center;justify-content:center;
-  font-family:var(--serif);font-size:0.95rem;font-weight:600;color:var(--gold-dark);
-}
-.author-name{font-weight:500;font-size:0.9rem;color:var(--ink);margin-bottom:0.15rem}
-.author-title{font-size:0.78rem;color:var(--ink-faint)}
-
 /* ─── CONTACT ─── */
 .contact{background:var(--ink);color:var(--white)}
 .contact .section-tag{color:var(--gold-light)}
@@ -351,10 +323,9 @@ footer{
   section{padding:5rem 2rem}
   .hero{padding:7rem 2rem 4rem}
   .about-grid,.skills-grid,.contact-grid{grid-template-columns:1fr;gap:3rem}
-  .testimonials-grid{grid-template-columns:1fr}
   .project-card{grid-template-columns:60px 1fr;gap:1rem}
   .project-meta{grid-column:2;text-align:left}
-  .hero-stats{gap:2rem}
+  .hero-stats{gap:2rem;flex-wrap:wrap}
   footer{flex-direction:column;gap:0.5rem;text-align:center;padding:1.5rem 2rem}
 }
 @media(max-width:600px){
@@ -392,7 +363,7 @@ footer{
     <div class="hero-circle c4"></div>
   </div>
 
-  <div class="hero-tag fade-in">Data Scientist </div>
+  <div class="hero-tag fade-in">Data Scientist</div>
   <h1 class="hero-name fade-in fade-in-delay-1">
     Mishra<br><em>Akash Kumar</em>
   </h1>
@@ -403,8 +374,6 @@ footer{
     M.Sc. Mathematics student passionate about data science, with strong expertise in statistics, machine learning,
     and deep learning. Proficient in Python, R, and Excel, with the mathematical rigour to build and interpret
     models that drive real-world insights.
-
-    Statistics Machine learning Deep learning Python R Excel MSc Mathematics
   </p>
   <div class="hero-actions fade-in fade-in-delay-3">
     <a href="#projects" class="btn-primary">View Projects</a>
@@ -422,8 +391,8 @@ footer{
     <div>
       <div class="stat-num">50<span>+</span></div>
       <div class="stat-label">Project Euler Problems Solved</div>
-    </div> 
-    <div> 
+    </div>
+    <div>
       <div class="stat-num"><span>Msc</span></div>
       <div class="stat-label">Maths and Statistics</div>
     </div>
@@ -436,9 +405,9 @@ footer{
   <h2 class="section-title fade-in">Curious mind,<br><em>rigorous methods.</em></h2>
   <div class="about-grid">
     <div class="about-text fade-in">
-      <p> I'm a mathematics postgraduate with a deep passion for uncovering patterns in data and using them to make smarter decisions. My academic journey has given me a solid grounding in the theoretical pillars of data science — from statistical inference and probability to optimisation and linear algebra — which I complement with hands-on experience in Python, R, and Excel. </p>
-      <p> What excites me most is the intersection of rigorous mathematics and real-world impact. Whether it's designing a neural network architecture, interpreting a regression model, or wrangling messy datasets, I approach every problem with both analytical precision and intellectual curiosity. I'm drawn to the ever-evolving fields of machine learning and deep learning, and I'm continuously expanding my skills through projects, coursework, and self-study. </p>
-      <p> My goal is to grow into a data scientist who doesn't just apply tools, but truly understands the mathematics behind them — building models that are not only accurate, but interpretable and trustworthy. </p>
+      <p>I'm a mathematics postgraduate with a deep passion for uncovering patterns in data and using them to make smarter decisions. My academic journey has given me a solid grounding in the theoretical pillars of data science — from statistical inference and probability to optimisation and linear algebra — which I complement with hands-on experience in Python, R, and Excel.</p>
+      <p>What excites me most is the intersection of rigorous mathematics and real-world impact. Whether it's designing a neural network architecture, interpreting a regression model, or wrangling messy datasets, I approach every problem with both analytical precision and intellectual curiosity. I'm drawn to the ever-evolving fields of machine learning and deep learning, and I'm continuously expanding my skills through projects, coursework, and self-study.</p>
+      <p>My goal is to grow into a data scientist who doesn't just apply tools, but truly understands the mathematics behind them — building models that are not only accurate, but interpretable and trustworthy.</p>
     </div>
     <div class="about-details fade-in fade-in-delay-1">
       <div class="detail-item">
@@ -451,11 +420,11 @@ footer{
       </div>
       <div class="detail-item">
         <span class="detail-key">Education</span>
-        <span class="detail-val">B.sc / M.sc, Mathematics</span>
+        <span class="detail-val">B.Sc / M.Sc, Mathematics</span>
       </div>
       <div class="detail-item">
         <span class="detail-key">Languages</span>
-        <span class="detail-val">Python, R, LaTex</span>
+        <span class="detail-val">Python, R, LaTeX</span>
       </div>
       <div class="detail-item">
         <span class="detail-key">Availability</span>
@@ -475,6 +444,7 @@ footer{
   <h2 class="section-title fade-in">Tools of the <em>trade.</em></h2>
   <p class="skills-intro fade-in">From statistical theory to machine learning — five disciplines where mathematics meets real-world data.</p>
   <div class="skills-grid" id="skillsGrid">
+
     <div class="skill-card fade-in">
       <div class="skill-icon">⊞</div>
       <div class="skill-name">Machine Learning</div>
@@ -497,12 +467,12 @@ footer{
         <span class="skill-tag">R</span>
         <span class="skill-tag">Python</span>
         <span class="skill-tag">GLMs</span>
-        <span class="skill-tag">bayesian</span>
+        <span class="skill-tag">Bayesian</span>
       </div>
       <div class="skill-bar-wrap">
         <div class="skill-bar"><div class="skill-bar-fill" data-width="88%"></div></div>
       </div>
-    </div> 
+    </div>
 
     <div class="skill-card fade-in fade-in-delay-2">
       <div class="skill-icon">⌬</div>
@@ -516,36 +486,22 @@ footer{
       <div class="skill-bar-wrap">
         <div class="skill-bar"><div class="skill-bar-fill" data-width="85%"></div></div>
       </div>
-    </div> 
+    </div>
 
     <div class="skill-card fade-in">
-  <div class="skill-icon">∿</div>
-  <div class="skill-name">Simulation Studies</div>
-  <div class="skill-desc">Monte Carlo methods, bootstrap resampling, statistical power analysis, and visualising distributions with publication-ready plots.</div>
-  <div class="skill-tags">
-    <span class="skill-tag">R</span>
-    <span class="skill-tag">ggplot2</span>
-    <span class="skill-tag">Quarto</span>
-    <span class="skill-tag">ShinyApp</span>
-  </div>
-  <div class="skill-bar-wrap">
-    <div class="skill-bar"><div class="skill-bar-fill" data-width="75%"></div></div>
-  </div>
-</div>
-
-<!--    <div class="skill-card fade-in fade-in-delay-1">
-      <div class="skill-icon">⬟</div>
-      <div class="skill-name">MLOps & Cloud</div>
-      <div class="skill-desc">Model versioning, CI/CD for ML, containerisation, and cloud deployment across AWS, GCP, and Azure.</div>
+      <div class="skill-icon">∿</div>
+      <div class="skill-name">Simulation Studies</div>
+      <div class="skill-desc">Monte Carlo methods, bootstrap resampling, statistical power analysis, and visualising distributions with publication-ready plots.</div>
       <div class="skill-tags">
-        <span class="skill-tag">MLflow</span>
-        <span class="skill-tag">Docker</span>
-        <span class="skill-tag">SageMaker</span>
+        <span class="skill-tag">R</span>
+        <span class="skill-tag">ggplot2</span>
+        <span class="skill-tag">Quarto</span>
+        <span class="skill-tag">ShinyApp</span>
       </div>
       <div class="skill-bar-wrap">
-        <div class="skill-bar"><div class="skill-bar-fill" data-width="78%"></div></div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="75%"></div></div>
       </div>
-    </div> -->
+    </div>
 
     <div class="skill-card fade-in fade-in-delay-2">
       <div class="skill-icon">△</div>
@@ -560,6 +516,7 @@ footer{
         <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
       </div>
     </div>
+
   </div>
 </section>
 
@@ -568,38 +525,30 @@ footer{
   <div class="section-tag fade-in">Selected Work</div>
   <h2 class="section-title fade-in">Projects that <em>matter.</em></h2>
   <div class="projects-list">
-    
+
     <div class="project-card fade-in">
-    <div class="project-num">01</div>
-    <div>
+      <div class="project-num">01</div>
+      <div>
         <div class="project-title">Whale Acoustic Intelligence</div>
-        <div class="project-desc">
-        An AI-powered acoustic classification system that analyzes underwater audio recordings to identify Humpback Whales and Orcas. Uses audio preprocessing, Short-Time Fourier Transform (STFT), Log-Mel spectrograms, and a Convolutional Neural Network (CNN) to extract acoustic patterns and classify whale species, achieving 95.5% test accuracy across 2,000 recordings.
-        </div>
+        <div class="project-desc">An AI-powered acoustic classification system that analyzes underwater audio recordings to identify Humpback Whales and Orcas. Uses audio preprocessing, Short-Time Fourier Transform (STFT), Log-Mel spectrograms, and a Convolutional Neural Network (CNN) to extract acoustic patterns and classify whale species, achieving 95.5% test accuracy across 2,000 recordings.</div>
         <div class="project-stack">
-        <span class="stack-pill">Python</span>
-        <span class="stack-pill">Deep Learning</span>
-        <span class="stack-pill">CNN</span>
-        <span class="stack-pill">Audio Processing</span>
-        <span class="stack-pill">Streamlit</span>
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">Deep Learning</span>
+          <span class="stack-pill">CNN</span>
+          <span class="stack-pill">Audio Processing</span>
+          <span class="stack-pill">Streamlit</span>
         </div>
-    </div>
-    <div class="project-meta">
+      </div>
+      <div class="project-meta">
         <div class="project-year">2026</div>
-        <a href="https://whale-acoustic-ai.streamlit.app"
-        class="project-link"
-        target="_blank"
-        rel="noopener noreferrer">Live Demo</a>
+        <a href="https://whale-acoustic-ai.streamlit.app" class="project-link" target="_blank" rel="noopener noreferrer">Live Demo</a>
+      </div>
     </div>
-    </div>
-
-
-
 
     <div class="project-card fade-in">
       <div class="project-num">02</div>
       <div>
-        <div class="project-title">A Simulation - Based Pedagogical Framework for Teaching Linear and Quadratic Discriminant Analysis</div>
+        <div class="project-title">A Simulation-Based Pedagogical Framework for Teaching Linear and Quadratic Discriminant Analysis</div>
         <div class="project-desc">Developed an interactive, simulation-driven teaching framework to explain Linear Discriminant Analysis (LDA) and Quadratic Discriminant Analysis (QDA) — two foundational classification techniques in statistical machine learning. The material uses simulated datasets to visually and intuitively demonstrate how decision boundaries are formed, how class distributions influence predictions, and where each method performs best. Designed to bridge the gap between mathematical theory and practical understanding, making complex statistical concepts accessible to learners at an introductory to intermediate level.</div>
         <div class="project-stack">
           <span class="stack-pill">R</span>
@@ -611,8 +560,7 @@ footer{
       </div>
       <div class="project-meta">
         <div class="project-year">2026</div>
-        <a href="https://akash-mishra-researcher.shinyapps.io/BoundaryLab-LDA-QDA-Explorer/" 
-        class="project-link">Live Project</a>
+        <a href="https://akash-mishra-researcher.shinyapps.io/BoundaryLab-LDA-QDA-Explorer/" class="project-link" target="_blank" rel="noopener noreferrer">Live Project</a>
       </div>
     </div>
 
@@ -630,31 +578,28 @@ footer{
       </div>
       <div class="project-meta">
         <div class="project-year">2026</div>
-        <a href="https://akash-mishra-007.github.io/Ring-Theory/" 
-        class="project-link">Live Project</a>
+        <a href="https://akash-mishra-007.github.io/Ring-Theory/" class="project-link" target="_blank" rel="noopener noreferrer">Live Project</a>
       </div>
     </div>
 
-    <div class="project-card fade-in">
-      <div class="project-num">04</div>
-      <div>
-        <div class="project-title">Exploring Binary Strings in Combinatorics</div>
-        <div class="project-desc">Pythonic Permutation is a Python-based project that bridges the gap between combinatorics and modern programming. As the world increasingly leans on coding and computational tools, this project demonstrates how Python can simplify and supercharge the study of combinatorics — making complex problems not just manageable, but genuinely fun.</div>
-        <div class="project-stack">
-          <span class="stack-pill">R</span>
-          <span class="stack-pill">R Markdown</span>
-          <span class="stack-pill">Combinatorics</span>
-          <span class="stack-pill">Core Maths</span>
-        </div>
-      </div>
-      <div class="project-meta">
-        <div class="project-year">2025</div>
-        <a href="https://akash-mishra-007.github.io/Combinatorics/" 
-        class="project-link"> Live Project</a>
-      </div>
+  <div class="project-card fade-in">
+  <div class="project-num">04</div>
+  <div>
+    <div class="project-title">Pythonic Permutation: Exploring Binary Strings in Combinatorics</div>
+    <div class="project-desc">A combinatorics project built in R Markdown that runs its code on the Python engine, bridging the gap between combinatorics and modern programming. As the world increasingly leans on coding and computational tools, this project demonstrates how Python can simplify and supercharge the study of binary strings and counting problems — making complex problems not just manageable, but genuinely fun.</div>
+    <div class="project-stack">
+      <span class="stack-pill">Python</span>
+      <span class="stack-pill">R Markdown</span>
+      <span class="stack-pill">Combinatorics</span>
+      <span class="stack-pill">Core Maths</span>
     </div>
+  </div>
+  <div class="project-meta">
+    <div class="project-year">2025</div>
+    <a href="https://akash-mishra-007.github.io/Combinatorics/" class="project-link" target="_blank" rel="noopener noreferrer">Live Project</a>
+  </div>
+  </div>
 
-    
   </div>
 </section>
 
@@ -670,12 +615,9 @@ footer{
       <div class="exp-company">Under Prof. Achyut Kumar Banerjee</div>
       <div class="exp-desc">Working as a research intern on updating and automating the ILORA database, streamlining data entry and management processes through automation to improve efficiency and accuracy.</div>
       <ul class="exp-achievements">
-        <li>To update and maintain the ILORA database, ensuring
-data accuracy, consistency, and integrity across records.</li>
-        <li>Designing and implementing an automated pipeline for the ILORA database update process using R
-and Python, reducing manual effort and improving reproducibility.</li>
-        <li>Tools used: R, Python; tasks include data cleaning, transformation, scripting, and process automation
-for research database management.</li>
+        <li>Update and maintain the ILORA database, ensuring data accuracy, consistency, and integrity across records.</li>
+        <li>Designing and implementing an automated pipeline for the ILORA database update process using R and Python, reducing manual effort and improving reproducibility.</li>
+        <li>Tools used: R, Python; tasks include data cleaning, transformation, scripting, and process automation for research database management.</li>
       </ul>
     </div>
 
@@ -684,25 +626,12 @@ for research database management.</li>
       <div class="exp-role">Assessment Evaluator (Teaching Support Role)</div>
       <div class="exp-company">J.P Classes</div>
       <ul class="exp-achievements">
-      <li> Evaluated and assessed student performance across tests and assignments, providing constructive feedback to support academic growth. Ensured accurate and consistent grading standards, contributing to a structured and effective learning environment.</li>
+        <li>Evaluated and assessed student performance across tests and assignments, providing constructive feedback to support academic growth. Ensured accurate and consistent grading standards, contributing to a structured and effective learning environment.</li>
       </ul>
     </div>
 
- <!--   <div class="exp-item fade-in">
-      <div class="exp-period">2019 — 2020</div>
-      <div class="exp-role">Junior Data Analyst</div>
-      <div class="exp-company">DataFirst Consulting</div>
-      <div class="exp-desc">Entry-level role focused on data wrangling, exploratory analysis, and business intelligence dashboard development for stakeholders across industries.</div>
-      <ul class="exp-achievements">
-        <li>Automated 12 manual reporting workflows using Python, saving 30+ hrs/week</li>
-        <li>Built executive dashboards used by C-suite stakeholders on a weekly basis</li>
-        <li>Contributed to 5 client-facing analytical reports cited in board presentations</li>
-      </ul>
-    </div> -->
-
   </div>
 </section>
-
 
 <!-- ══════════════ CONTACT ══════════════ -->
 <section class="contact" id="contact">
@@ -721,43 +650,45 @@ for research database management.</li>
           <span class="contact-link-val">akash.mishra.researcher@gmail.com</span>
           <span class="contact-arrow">→</span>
         </a>
-        <a href="https://www.linkedin.com/in/akash-mishra--/" target="_blank" class="contact-link">
+        <a href="https://www.linkedin.com/in/akash-mishra--/" target="_blank" rel="noopener noreferrer" class="contact-link">
           <span class="contact-link-label">LinkedIn</span>
-          <span class="contact-link-val">linkedin.com/in/akashmishra</span>
+          <span class="contact-link-val">linkedin.com/in/akash-mishra--</span>
           <span class="contact-arrow">→</span>
         </a>
-        <a href="https://github.com/Akash-Mishra-007" target="_blank" class="contact-link">
+        <a href="https://github.com/Akash-Mishra-007" target="_blank" rel="noopener noreferrer" class="contact-link">
           <span class="contact-link-label">GitHub</span>
-          <span class="contact-link-val">github.com/akashmishra</span>
+          <span class="contact-link-val">github.com/Akash-Mishra-007</span>
           <span class="contact-arrow">→</span>
         </a>
-        <a href="https://drive.google.com/drive/folders/1lOr0e5Odfnrmr3csrX4Jc6AGFgIGd5Q2?usp=drive_link" class="contact-link">
+        <a href="https://drive.google.com/drive/folders/1lOr0e5Odfnrmr3csrX4Jc6AGFgIGd5Q2?usp=drive_link" target="_blank" rel="noopener noreferrer" class="contact-link">
           <span class="contact-link-label">Resume</span>
           <span class="contact-link-val">Download PDF</span>
           <span class="contact-arrow">↓</span>
         </a>
       </div>
     </div>
-<form class="contact-form" action="https://formspree.io/f/mrppvalr" method="POST">
-  <div class="form-field">
-    <label class="form-label">Name</label>
-    <input class="form-input" type="text" name="name" placeholder="Your full name" required/>
+
+    <form class="contact-form" action="https://formspree.io/f/mrppvalr" method="POST">
+      <div class="form-field">
+        <label class="form-label" for="name">Name</label>
+        <input class="form-input" id="name" type="text" name="name" placeholder="Your full name" required/>
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="email">Email</label>
+        <input class="form-input" id="email" type="email" name="email" placeholder="your@email.com" required/>
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="subject">Subject</label>
+        <input class="form-input" id="subject" type="text" name="subject" placeholder="Project inquiry, collaboration..."/>
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="message">Message</label>
+        <textarea class="form-input" id="message" name="message" placeholder="Tell me about your project or idea..." required></textarea>
+      </div>
+      <button type="submit" class="btn-send" id="submitBtn">Send Message</button>
+    </form>
+
   </div>
-  
-  <div class="form-field">
-    <label class="form-label">Email</label>
-    <input class="form-input" type="email" name="email" placeholder="your@email.com" required/>
-  </div>
-  <div class="form-field">
-    <label class="form-label">Subject</label>
-    <input class="form-input" type="text" name="subject" placeholder="Project inquiry, collaboration..."/>
-  </div>
-  <div class="form-field">
-    <label class="form-label">Message</label>
-    <textarea class="form-input" name="message" placeholder="Tell me about your project or idea..." required></textarea>
-  </div>
-  <button type="submit" class="btn-send" id="submitBtn">Send Message</button>
-</form>  </div>
 </section>
 
 <!-- FOOTER -->
@@ -787,7 +718,7 @@ document.addEventListener('mousemove', e => {
   requestAnimationFrame(animateRing);
 })();
 
-document.querySelectorAll('a, button, .project-card, .skill-card, .testimonial-card').forEach(el => {
+document.querySelectorAll('a, button, .project-card, .skill-card').forEach(el => {
   el.addEventListener('mouseenter', () => {
     ring.style.width   = '56px';
     ring.style.height  = '56px';
@@ -837,27 +768,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 /* ── Nav Shadow on Scroll ── */
 window.addEventListener('scroll', () => {
   const nav = document.querySelector('nav');
-  if (window.scrollY > 40) {
-    nav.style.boxShadow = '0 1px 24px rgba(0,0,0,0.06)';
-  } else {
-    nav.style.boxShadow = 'none';
-  }
+  nav.style.boxShadow = window.scrollY > 40 ? '0 1px 24px rgba(0,0,0,0.06)' : 'none';
 });
-
-/* ── Contact Form ── */
-function handleSubmit(e) {
-  e.preventDefault();
-  const btn = document.getElementById('submitBtn');
-  btn.textContent = 'Sending…';
-  btn.disabled = true;
-  btn.style.opacity = '0.7';
-  setTimeout(() => {
-    btn.textContent = 'Message Sent ✓';
-    btn.style.background = '#3B6D11';
-    btn.style.opacity = '1';
-    e.target.reset();
-  }, 1200);
-}
 </script>
 </body>
 </html>
