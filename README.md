@@ -18,8 +18,8 @@ A personal portfolio website showcasing my work in **data science, statistics, m
 |---|---|---|---|
 | 01 | **Whale Acoustic Intelligence**: CNN-based classifier for Humpback Whale and Orca sounds (95.5% test accuracy on 2,000 recordings) | Python, Deep Learning, CNN, Streamlit | [Live demo](https://whale-acoustic-ai.streamlit.app) |
 | 02 | **BoundaryLab**: simulation-based teaching framework for LDA and QDA | R, Quarto, Shiny | [Live project](https://akash-mishra-researcher.shinyapps.io/BoundaryLab-LDA-QDA-Explorer/) |
-| 03 | **Irreducible Elements in a Ring**: teaching material on abstract algebra | R, Quarto, LaTeX | [Live project](https://akash-mishra-007.github.io/Ring-Theory/) |
-| 04 | **Pythonic Permutation**: exploring binary strings in combinatorics, built in R Markdown and run on the Python engine | Python, R Markdown | [Live project](https://akash-mishra-007.github.io/Combinatorics/) |
+| 03 | **SonicSplit**: interactive audio source separation platform solving the Cocktail Party Problem via FastICA | React, TypeScript, Web Audio API, Python, Flask, MATLAB | [Live project](https://sound-splitter.streamlit.app/) |
+| 04 | **Irreducible Elements in a Ring**: teaching material on abstract algebra | R, Quarto, LaTeX | [Live project](https://akash-mishra-007.github.io/Ring-Theory/) |
 
 ## Features
 
